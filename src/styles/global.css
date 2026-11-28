@@ -74,14 +74,18 @@ blockquote { margin: 0 1.45rem 1.45rem; padding: 0; }
   html { font-size: 100%; }
 }
 
+/* Shared page container */
+.container {
+  max-width: 690px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
 /* Header */
 .header-container {
-  padding: 40px 10px 15px;
+  padding: 40px 0 15px;
 }
 .header-container__inner {
-  max-width: 690px;
-  margin: auto;
-  padding: 0 20px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -122,10 +126,9 @@ blockquote { margin: 0 1.45rem 1.45rem; padding: 0; }
 
 /* Post list */
 .post-list {
-  padding: 15px 20px;
+  padding-top: 15px;
+  padding-bottom: 15px;
   background-color: transparent;
-  max-width: 690px;
-  margin: auto;
 }
 .post-list__item {
   margin-bottom: 1.2rem;
@@ -142,7 +145,7 @@ blockquote { margin: 0 1.45rem 1.45rem; padding: 0; }
 }
 .post-list__title {
   margin: 0 0 4px 0;
-  font-size: 16px;
+  font-size: 18px;
 }
 @media only screen and (min-width: 768px) {
   .post-list__title { font-size: 18px; }
@@ -174,9 +177,9 @@ blockquote { margin: 0 1.45rem 1.45rem; padding: 0; }
   color: rgba(0,0,0,.8);
 }
 .post-detail {
-  padding: 15px;
-  max-width: 690px;
-  margin: 20px auto 0;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  margin-top: 20px;
 }
 .post-detail__title {
   margin-bottom: 8px;

@@ -20,7 +20,7 @@ function formatDate(date: Date) {
   </head>
   <body>
     <Header />
-    <ul class="post-list">
+    <ul class="post-list container">
       {posts.map((post) => (
         <li class="post-list__item">
           <a href={`/${post.id}/`} class="post-list__link">
