@@ -1,5 +1,5 @@
 ---
-title: "Glossary: Containers"
+title: "A container shares your OS, a VM doesn't"
 pubDate: "2019-02-02"
 heroImage: ""
 description: "A container is a set of one or more applications isolated from the rest of a system. It's a mechanism originated from the necesity of sharing server resources…"

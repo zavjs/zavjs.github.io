@@ -1,5 +1,5 @@
 ---
-title: "ES6 Arrow Functions"
+title: "Arrow functions fix `this`, not just syntax"
 pubDate: "2019-02-03"
 heroImage: ""
 description: "There are different ways to call a function, and each one changes what this refers to. ES6 introduced arrow functions to make our lives easier."

@@ -1,5 +1,5 @@
 ---
-title: "Private Routes in React"
+title: "Route protection in the component"
 pubDate: "2018-01-17"
 heroImage: ""
 description: "First, make sure you have a React project set up. If not, and you don't know how to, it's probably best to install create-react-app, by going to the terminal…"

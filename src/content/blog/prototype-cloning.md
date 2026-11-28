@@ -1,5 +1,5 @@
 ---
-title: "Prototype and Clone"
+title: "Delegation and copying aren't the same thing"
 pubDate: "2019-02-03"
 heroImage: ""
 description: "Sometimes you don't want to delegate from a prototype, like mentioned here and here. Instead, you want to have all properties of the prototype copied into the…"

@@ -1,5 +1,5 @@
 ---
-title: "Glossary: JS prototypes"
+title: "JavaScript doesn't have classical inheritance"
 pubDate: "2019-02-03"
 heroImage: ""
 description: "A prototype is an object used to model other objects. It's similar to a class in the sense it allows for the creation of any number of object instances, but…"

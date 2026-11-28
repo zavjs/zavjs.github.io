@@ -1,5 +1,5 @@
 ---
-title: "Using JavaScript Promises"
+title: "XHR is the reason Promises exist"
 pubDate: "2017-12-29"
 heroImage: ""
 description: "For many years on the web, the way to make asynchronous requests was by using the XMLHttpRequest API. Built my Microsoft, it soon became the standard way to…"

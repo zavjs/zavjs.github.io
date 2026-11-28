@@ -1,5 +1,5 @@
 ---
-title: "Generating an SSH key"
+title: "Passwords aren't good enough for server access"
 pubDate: "2019-02-03"
 heroImage: ""
 description: "Passwords tend to be weak and predictable. People pick what's easy to remember, so passwords like 123456 and mickeymouse123 are everywhere."

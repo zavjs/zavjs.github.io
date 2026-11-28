@@ -1,5 +1,5 @@
 ---
-title: "Glossary: Object Create"
+title: "`Object.create` delegates, it doesn't copy"
 pubDate: "2019-02-03"
 heroImage: ""
 description: "Object.create is a method that takes one object as the first parameter and makes it the delegate for the newly created object instances."

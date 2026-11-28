@@ -1,5 +1,5 @@
 ---
-title: "Understading Automated Toolkits"
+title: "Build tools are just Node.js scripts"
 pubDate: "2018-01-10"
 heroImage: ""
 description: "If you're familiar with toolkits that aim automating repetitive tasks, like compressing css, or ugliflying js files (like Gulp), you might be wondering how…"

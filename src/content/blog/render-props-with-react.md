@@ -1,5 +1,5 @@
 ---
-title: "Design Patterns: Render Props"
+title: "Render props are just functions as children"
 pubDate: "2018-02-28"
 heroImage: ""
 description: "Render props is a pattern that allows us to delegate rendering away from the component implementation itself, meaning it will do something under the curtains…"

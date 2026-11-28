@@ -1,5 +1,5 @@
 ---
-title: "Flattening an Arbitrarily Nested Object"
+title: "Nested objects need recursion, not loops"
 pubDate: "2017-12-22"
 heroImage: ""
 description: "In this post, we'll flatten an arbitrarily nested object into an array of its values, discarding the keys."

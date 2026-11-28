@@ -1,5 +1,5 @@
 ---
-title: "Design Patterns: JavaScript"
+title: "Design patterns are vocabulary, not blueprints"
 pubDate: "2018-09-29"
 heroImage: ""
 description: "Design patterns are proven reusable solutions to a recurrent problem. To be considered a pattern, the solution must not be obvious. Most of the times, patterns…"

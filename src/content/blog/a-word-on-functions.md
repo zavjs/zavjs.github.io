@@ -1,5 +1,5 @@
 ---
-title: "Function context in JavaScript"
+title: "Functions are just values in JavaScript"
 pubDate: "2018-01-02"
 heroImage: ""
 description: "Functions are first class components in JavaScript. That means functions are treated just like any other kind of object, on account that they can be attributed…"
