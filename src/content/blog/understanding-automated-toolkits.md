@@ -39,8 +39,6 @@ project
     │   styles.min.css
 ```
 
--
-
 The following would be how I want things to work:
 
 ```js
@@ -69,8 +67,6 @@ droll.task("watch:css", () => {
 droll.execute("watch:css");
 ```
 
--
-
 ## The Node.js File System Module
 
 The main star for tonight has to be Node's File System Module, as it contains all of the file managing functionalities we need to create Droll.
@@ -90,8 +86,6 @@ console.log(fs.readFileSync("myfile.txt", "utf-8")); //file contents
 fs.writeFileSync("mynewfile.txt", "my new file is awesome"); //file written
 ```
 
--
-
 Additionally, the FS module has another very important method called 'watch'. Watch will, ehrm, well... watch a given directory or filename and enable users the ability to execute functionality when that file is changed.
 
 ```js
@@ -100,8 +94,6 @@ fs.watch("myfile.txt", (eventType, filename) => {
   console.log(eventType); // 'change', if file changed
 });
 ```
-
--
 
 ## The Fluent Pattern
 
@@ -124,8 +116,6 @@ var parent = div.parent();
 parent.hide();
 ```
 
--
-
 It's important to notice however that, when we execute any given object's method, that object doesn't return itself. It returns whatever the method should be returning:
 
 ```js
@@ -138,8 +128,6 @@ var obj = {
 for the value 1 (which doesn't exist), instead of the object itself. */
 obj.abc().def();
 ```
-
--
 
 The way to make Droll provide the ability to chain its methods is simple: we should return the Droll's context upon every method execution.
 
@@ -169,8 +157,6 @@ module.exports = {
 };
 ```
 
--
-
 ### Task
 
 In order for us to control when a specific functionality will be executed, we should hold that functionality encapsulated while naming it for later reference. We'll just create an internal property within Droll to associate a given task name to a given function:
@@ -186,8 +172,6 @@ module.exports = {
   }
 };
 ```
-
--
 
 ### Execute
 
@@ -205,8 +189,6 @@ module.exports = {
 };
 ```
 
--
-
 So, for example, we can specify when a task will be executed like this:
 
 ```js
@@ -218,8 +200,6 @@ droll.task("mytask", function anon() {
 // here is where the 'anon' function will be executed effectively
 droll.execute("mytask");
 ```
-
--
 
 ### Watch
 
@@ -245,8 +225,6 @@ module.exports = {
   }
 };
 ```
-
--
 
 ### Source
 
@@ -312,8 +290,6 @@ Since _curVal is being stored as a Buffer object, our goal is to apply the funct
 }
 ```
 
--
-
 ### Dist
 
 Dist will simply create a file with the previously set temporary values inside of it. The dist function will only receive one argument, the file name. The file content will be automatically inferred from Droll's property.
@@ -325,8 +301,6 @@ Dist will simply create a file with the previously set temporary values inside o
   }
 }
 ```
-
--
 
 ## Final Product
 
@@ -365,8 +339,6 @@ module.exports = {
   }
 };
 ```
-
--
 
 The intended functionality designed at the beginning should work properly, now.
 For educational purposes let's use an actual function inside the pipe method, that would simulate minifying a css file.
