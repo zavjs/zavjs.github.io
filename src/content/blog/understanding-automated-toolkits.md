@@ -25,7 +25,7 @@ The way I like to address challenges/issues is by using real world use cases as 
 
 For example, let's assume a simple task that involves watching for changes on a given directory or file, applying changes to a temporary copy of that file, and creating a new file with the modified contents.
 
-More specifically, a very common development task: having CSS files compressed into a new file. Let's assume two folders, one named src, and another named dist. src will contain the intact original css file whereas dist will hold the newly created minified version:
+More specifically, a very common development task: having CSS files compressed into a new file. Let's assume two folders, one named `src`, and another named `dist`. `src` will contain the intact original css file whereas `dist` will hold the newly created minified version:
 
 ```text
 project
@@ -75,7 +75,7 @@ droll.execute("watch:css");
 
 The main star for tonight has to be Node's File System Module, as it contains all of the file managing functionalities we need to create Droll.
 
-See, whenever we wish to read from a file (./src/styles.css, for example), we should use fs.readFile, or even fs.readFileSync. To write, we use fs.writeFile, or fs.writeFileSync. The difference between each of the items in both pairs is asynchronicity - that is, whether you want to block runtime while attempting to read the file or not.
+See, whenever we wish to read from a file (`./src/styles.css`, for example), we should use fs.readFile, or even fs.readFileSync. To write, we use fs.writeFile, or fs.writeFileSync. The difference between each of the items in both pairs is asynchronicity - that is, whether you want to block runtime while attempting to read the file or not.
 
 Since we don't expect the user (or any other users for that matter) to be doing concurrent operations (like it would happen if we were to create a Node.js Web server, for example), we will explicitly and intentionally be using the synchronous versions of these methods.
 
@@ -401,4 +401,4 @@ This toolkit can be improved in a variety of ways, for example:
 
 - Targeting files by extension, by providing wildcard values such as 'src/*/.js', in case we wish to target all js or css files inside a given folder
 
-Checkout the github repository.
+Checkout the [github repository](https://github.com/zavjs/drolljs).
