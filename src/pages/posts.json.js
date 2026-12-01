@@ -1,11 +1,9 @@
-import { readFile } from 'node:fs/promises';
-import { fileURLToPath } from 'node:url';
 import { getCollection } from 'astro:content';
 
 export const prerender = true;
 
 // Drop MDX-only syntax so the body renders cleanly in a plain text consumer
-// (e.g. the terminal demo at github.com/zavjs/react-terminal). We keep the
+// (e.g. the terminal demo at github.com/zavjs/react-terminal). Keep the
 // markdown intact otherwise so headings and code fences still read well.
 const stripFrontmatter = (src) => src.replace(/^---\n[\s\S]*?\n---\n?/, '');
 
@@ -21,28 +19,24 @@ const stripMdx = (src) => stripFrontmatter(src)
   .replace(/\n{3,}/g, '\n\n')
   .trim();
 
-const BLOG_DIR = fileURLToPath(new URL('../content/blog/', import.meta.url));
-
-const readBody = async (slug) => {
-  for (const ext of ['md', 'mdx']) {
-    try {
-      return await readFile(`${BLOG_DIR}${slug}.${ext}`, 'utf8');
-    } catch { /* try next extension */ }
-  }
+// Content layer entries expose the raw markdown body on `.body` for MD and
+// MDX. Fall back to `.rendered.html` stripped, as a last resort.
+const rawBody = (entry) => {
+  if (typeof entry.body === 'string') return entry.body;
+  const html = entry.rendered?.html;
+  if (typeof html === 'string') return html.replace(/<[^>]+>/g, '');
   return '';
 };
 
 export async function GET() {
   const posts = await getCollection('blog');
-  const entries = await Promise.all(
-    posts.map(async (p) => ({
-      slug: p.id,
-      title: p.data.title,
-      description: p.data.description ?? '',
-      pubDate: p.data.pubDate.toISOString(),
-      body: stripMdx(await readBody(p.id)),
-    }))
-  );
+  const entries = posts.map((p) => ({
+    slug: p.id,
+    title: p.data.title,
+    description: p.data.description ?? '',
+    pubDate: p.data.pubDate.toISOString(),
+    body: stripMdx(rawBody(p)),
+  }));
   entries.sort((a, b) => b.pubDate.localeCompare(a.pubDate));
 
   return new Response(JSON.stringify(entries, null, 2), {
